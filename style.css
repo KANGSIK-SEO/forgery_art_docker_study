@@ -1,5 +1,11 @@
 /* ─── Reset & Base ─── */
-*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 :root {
     --bg: #0a0a0f;
@@ -25,13 +31,16 @@ body {
 
 .scanline {
     position: fixed;
-    top: 0; left: 0; right: 0; bottom: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
     background: repeating-linear-gradient(
         0deg,
         transparent,
         transparent 2px,
-        rgba(255,255,255,0.01) 2px,
-        rgba(255,255,255,0.01) 4px
+        rgba(255, 255, 255, 0.01) 2px,
+        rgba(255, 255, 255, 0.01) 4px
     );
     pointer-events: none;
     z-index: 9999;
@@ -60,8 +69,13 @@ header {
 }
 
 @keyframes pulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.5; }
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
 }
 
 .subtitle {
@@ -82,7 +96,9 @@ header {
     flex-wrap: wrap;
 }
 
-.divider { color: var(--accent); }
+.divider {
+    color: var(--accent);
+}
 
 /* ─── Buttons ─── */
 .btn {
@@ -115,7 +131,9 @@ header {
     border: 1px solid var(--border);
 }
 
-.btn-secondary:hover { border-color: var(--accent); }
+.btn-secondary:hover {
+    border-color: var(--accent);
+}
 
 .btn-capture {
     background: #e74c3c;
@@ -132,8 +150,15 @@ header {
 }
 
 @keyframes glow {
-    0%, 100% { box-shadow: 0 0 5px var(--accent-glow); }
-    50% { box-shadow: 0 0 25px var(--accent-glow), 0 0 50px var(--accent-glow); }
+    0%,
+    100% {
+        box-shadow: 0 0 5px var(--accent-glow);
+    }
+    50% {
+        box-shadow:
+            0 0 25px var(--accent-glow),
+            0 0 50px var(--accent-glow);
+    }
 }
 
 /* ─── Upload ─── */
@@ -153,15 +178,25 @@ header {
     background: var(--surface);
 }
 
-.upload-box:hover, .upload-box.dragover {
+.upload-box:hover,
+.upload-box.dragover {
     border-color: var(--accent);
     background: #14141f;
     box-shadow: 0 0 40px var(--accent-glow);
 }
 
-.upload-icon { color: var(--accent); margin-bottom: 1.5rem; }
-.upload-box h2 { font-size: 1.3rem; margin-bottom: 0.5rem; }
-.upload-box p { color: var(--text-dim); font-size: 0.9rem; }
+.upload-icon {
+    color: var(--accent);
+    margin-bottom: 1.5rem;
+}
+.upload-box h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+.upload-box p {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+}
 
 .upload-buttons {
     display: flex;
@@ -197,22 +232,42 @@ header {
 
 .camera-overlay {
     position: absolute;
-    top: 10%; left: 10%; right: 10%; bottom: 10%;
+    top: 10%;
+    left: 10%;
+    right: 10%;
+    bottom: 10%;
     border: 1px solid var(--accent);
     opacity: 0.5;
 }
 
 .corner {
     position: absolute;
-    width: 20px; height: 20px;
+    width: 20px;
+    height: 20px;
     border-color: var(--accent);
     border-style: solid;
 }
 
-.tl { top: -1px; left: -1px; border-width: 3px 0 0 3px; }
-.tr { top: -1px; right: -1px; border-width: 3px 3px 0 0; }
-.bl { bottom: -1px; left: -1px; border-width: 0 0 3px 3px; }
-.br { bottom: -1px; right: -1px; border-width: 0 3px 3px 0; }
+.tl {
+    top: -1px;
+    left: -1px;
+    border-width: 3px 0 0 3px;
+}
+.tr {
+    top: -1px;
+    right: -1px;
+    border-width: 3px 3px 0 0;
+}
+.bl {
+    bottom: -1px;
+    left: -1px;
+    border-width: 0 0 3px 3px;
+}
+.br {
+    bottom: -1px;
+    right: -1px;
+    border-width: 0 3px 3px 0;
+}
 
 .camera-controls {
     position: absolute;
@@ -296,11 +351,16 @@ header {
     transition: color 0.3s;
 }
 
-.step.active { color: var(--accent); }
-.step.done { color: var(--genuine); }
+.step.active {
+    color: var(--accent);
+}
+.step.done {
+    color: var(--genuine);
+}
 
 .step-indicator {
-    width: 12px; height: 12px;
+    width: 12px;
+    height: 12px;
     border: 2px solid currentColor;
     border-radius: 50%;
     transition: all 0.3s;
@@ -319,8 +379,13 @@ header {
 }
 
 @keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.3; }
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.3;
+    }
 }
 
 .quantum-visual {
@@ -364,8 +429,12 @@ header {
     font-weight: 900;
 }
 
-.verdict-card.genuine .verdict-text { color: var(--genuine); }
-.verdict-card.forgery .verdict-text { color: var(--forgery); }
+.verdict-card.genuine .verdict-text {
+    color: var(--genuine);
+}
+.verdict-card.forgery .verdict-text {
+    color: var(--forgery);
+}
 
 .confidence-meter {
     display: flex;
@@ -392,10 +461,17 @@ header {
     width: 0;
 }
 
-.verdict-card.genuine .meter-fill { background: var(--genuine); }
-.verdict-card.forgery .meter-fill { background: var(--forgery); }
+.verdict-card.genuine .meter-fill {
+    background: var(--genuine);
+}
+.verdict-card.forgery .meter-fill {
+    background: var(--forgery);
+}
 
-.meter-value { font-weight: 700; min-width: 45px; }
+.meter-value {
+    font-weight: 700;
+    min-width: 45px;
+}
 
 /* Report Grid */
 .report-grid {
@@ -406,9 +482,17 @@ header {
 }
 
 @media (max-width: 640px) {
-    .report-grid { grid-template-columns: 1fr; }
-    .logo { font-size: 1.6rem; letter-spacing: 2px; }
-    .upload-buttons { flex-direction: column; align-items: center; }
+    .report-grid {
+        grid-template-columns: 1fr;
+    }
+    .logo {
+        font-size: 1.6rem;
+        letter-spacing: 2px;
+    }
+    .upload-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
 }
 
 .report-card {
@@ -445,7 +529,8 @@ header {
 }
 
 .color-swatch {
-    width: 36px; height: 36px;
+    width: 36px;
+    height: 36px;
     border-radius: 4px;
     border: 1px solid var(--border);
 }
@@ -465,9 +550,16 @@ header {
     font-size: 0.8rem;
 }
 
-.report-footer p { margin-bottom: 0.4rem; }
-.disclaimer { font-style: italic; margin: 1rem 0 !important; }
-.report-footer .btn { margin-top: 0.5rem; }
+.report-footer p {
+    margin-bottom: 0.4rem;
+}
+.disclaimer {
+    font-style: italic;
+    margin: 1rem 0 !important;
+}
+.report-footer .btn {
+    margin-top: 0.5rem;
+}
 
 /* Footer */
 footer {
@@ -480,4 +572,6 @@ footer {
 }
 
 /* Utility */
-.hidden { display: none !important; }
+.hidden {
+    display: none !important;
+}
